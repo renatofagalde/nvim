@@ -56,3 +56,6 @@ end, { desc = "Terminate Debug Session" })
 map("n", "<leader>de", function()
   require("dapui").eval()
 end, { desc = "Evaluate Expression" })
+
+-- 🤖 Commit com IA (Claude Code CLI) — <leader>gm ou :AICommit
+require("config.ai_commit").setup()

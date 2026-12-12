@@ -9,9 +9,6 @@ return {
       local dap = require("dap")
       local dapui = require("dapui")
 
-      dap.set_log_level("TRACE")
-      print("DAP log: " .. vim.fn.stdpath("cache") .. "/dap.log")
-
       dapui.setup()
 
       dap.listeners.after.event_initialized["dapui_config"] = function()

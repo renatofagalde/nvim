@@ -45,13 +45,24 @@ Uma colinha prática do meu setup **LazyVim** (com LSP) + **Go** (gopls/delve) e
 | **Voltar posição (jumplist)** | Normal | `Ctrl+o` | Volta para onde estava |
 | **Avançar posição (jumplist)** | Normal | `Ctrl+i` | Avança no histórico |
 | **Voltar último ponto de inserção + Insert** | Normal → Insert | `gi` | Nativo do Vim |
-| **Fechar TAB atual** 🗂️ | Normal | `<leader><tab>d` | Fecha a aba atual |
-| **Abrir nova TAB** | Normal | `<leader><tab><tab>` | Nova aba |
-| **TAB seguinte** | Normal | `<leader><tab>]` | Navega para a próxima |
-| **TAB anterior** | Normal | `<leader><tab>[` | Navega para a anterior |
-| **Fechar outras TABs** | Normal | `<leader><tab>o` | Mantém só a atual |
+| **Explorer (lado direito)** 🗂️ | Normal | `<leader>e` | Abre/fecha o **Snacks explorer** na raiz do projeto — agora no lado **direito** |
+| **Explorer no cwd** | Normal | `<leader>E` | Snacks explorer a partir do diretório atual (cwd) |
+
+### 🗂️ TABs (abas)
+
+| Ação | Modo | Atalho | Observações |
+|---|---|---|---|
+| **Abrir nova TAB** | Normal | `<leader><tab><tab>` | `:tabnew` |
+| **TAB seguinte** | Normal | `<leader><tab>]` | `:tabnext` |
+| **TAB anterior** | Normal | `<leader><tab>[` | `:tabprevious` |
+| **Primeira TAB** | Normal | `<leader><tab>f` | `:tabfirst` |
+| **Última TAB** | Normal | `<leader><tab>l` | `:tablast` |
+| **Fechar TAB atual** | Normal | `<leader><tab>d` | `:tabclose` |
+| **Fechar outras TABs** | Normal | `<leader><tab>o` | Mantém só a atual (`:tabonly`) |
 
 > 💡 Dica: se `clipboard=unnamedplus` estiver ativo, os yanks/puts padrão já usam o clipboard do sistema.
+>
+> 💡 Autocomplete: o menu aparece sozinho ao digitar; aceite com **`Tab`** (preset `super-tab`) ou `Enter`. `Ctrl+Space` força o menu.
 
 ---
 
